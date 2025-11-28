@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BLENDET_LEARNING_GitHub_Blazor/1.0.0": {
+        "runtime": {
+          "BLENDET_LEARNING_GitHub_Blazor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BLENDET_LEARNING_GitHub_Blazor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

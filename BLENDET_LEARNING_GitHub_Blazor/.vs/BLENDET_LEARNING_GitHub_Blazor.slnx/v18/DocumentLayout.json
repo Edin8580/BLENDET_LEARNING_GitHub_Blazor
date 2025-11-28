@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\BLENDET_LEARNING_GitHub_Blazor\\BLENDET_LEARNING_GitHub_Blazor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E74D7760-988C-4E92-A941-DD20750ADDA2}|BLENDET_LEARNING_GitHub_Blazor.csproj|c:\\temp\\blendet_learning_github_blazor\\blendet_learning_github_blazor\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E74D7760-988C-4E92-A941-DD20750ADDA2}|BLENDET_LEARNING_GitHub_Blazor.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E74D7760-988C-4E92-A941-DD20750ADDA2}|BLENDET_LEARNING_GitHub_Blazor.csproj|c:\\temp\\blendet_learning_github_blazor\\blendet_learning_github_blazor\\components\\pages\\edinademi.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E74D7760-988C-4E92-A941-DD20750ADDA2}|BLENDET_LEARNING_GitHub_Blazor.csproj|solutionrelative:components\\pages\\edinademi.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\BLENDET_LEARNING_GitHub_Blazor\\BLENDET_LEARNING_GitHub_Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\BLENDET_LEARNING_GitHub_Blazor\\BLENDET_LEARNING_GitHub_Blazor\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T15:31:04.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EdinAdemi.razor",
+              "DocumentMoniker": "C:\\Temp\\BLENDET_LEARNING_GitHub_Blazor\\BLENDET_LEARNING_GitHub_Blazor\\Components\\Pages\\EdinAdemi.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\EdinAdemi.razor",
+              "ToolTip": "C:\\Temp\\BLENDET_LEARNING_GitHub_Blazor\\BLENDET_LEARNING_GitHub_Blazor\\Components\\Pages\\EdinAdemi.razor",
+              "RelativeToolTip": "Components\\Pages\\EdinAdemi.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T15:30:58.304Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
